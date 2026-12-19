@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GigGuard</string>
+    <string name="app_tagline">Beyond Earnings, Towards Security.</string>
+    <string name="sdg_badge">SDG 10 · Reduced Inequalities</string>
+    <string name="demo_data_banner">Demo Data – Sample Information</string>
+    <string name="local_storage_badge">Local Device Storage · Cloud-Ready</string>
+    <string name="reset_demo_action">RESET DEMO</string>
+</resources>

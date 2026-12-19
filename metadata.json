@@ -1,0 +1,6 @@
+{
+  "name": "GigGuard",
+  "description": "Beyond Earnings, Towards Security — Financial safety, expense tracking, savings planner, welfare navigator, emergency support, and grievance center for gig workers (SDG 10).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
